@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>⚽ Football Zone</h2>
+    <div>
+      <button onclick="showSection('home')">Home</button>
+      <button id="loginBtn" onclick="showSection('login')">Login</button>
+      <button id="signupBtn" onclick="showSection('signup')">Sign Up</button>
+      <button id="logoutBtn" onclick="logout()" class="hidden">Logout</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="section active">
+      <div class="hero">
+        <h1>Welcome to Football Zone</h1>
+        <p>Follow your favourite matches and teams.</p>
+      </div>
+
+      <h2>Upcoming Matches</h2>
+      <div class="matches">
+        <div class="match-card">
+          <h3>Manchester City vs Liverpool</h3>
+          <p>Sunday • 7:30 PM</p>
+          <button onclick="showMatch('Manchester City vs Liverpool')">View Match</button>
+        </div>
+
+        <div class="match-card">
+          <h3>Real Madrid vs Barcelona</h3>
+          <p>Monday • 9:00 PM</p>
+          <button onclick="showMatch('Real Madrid vs Barcelona')">View Match</button>
+        </div>
+
+        <div class="match-card">
+          <h3>Arsenal vs Chelsea</h3>
+          <p>Wednesday • 8:00 PM</p>
+          <button onclick="showMatch('Arsenal vs Chelsea')">View Match</button>
+        </div>
+      </div>
+
+      <p id="matchMessage"></p>
+    </section>
+
+    <section id="login" class="section">
+      <div class="form-box">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+     <button onclick="window.location.href='login.html'">Login</button>
+
+        <p id="loginMessage"></p>
+      </div>
+    </section>
+
+    <section id="signup" class="section">
+      <div class="form-box">
+        <h2>Sign Up</h2>
+        <input type="text" id="signupName" placeholder="Name">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <button onclick="signup()">Create Account</button>
+        <p id="signupMessage"></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
