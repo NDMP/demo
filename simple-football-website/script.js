@@ -66,3 +66,63 @@ function showMatch(matchName) {
 }
 
 updateNavigation();
+// Default User
+
+const defaultUser = {
+    username: "maya",
+    password: "pavithra"
+};
+
+// Store only once
+if (!localStorage.getItem("footballUser")) {
+    localStorage.setItem(
+        "footballUser",
+        JSON.stringify(defaultUser)
+    );
+}
+
+function login() {
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    let user = JSON.parse(localStorage.getItem("footballUser"));
+
+    if(username === user.username && password === user.password){
+
+        localStorage.setItem("loggedIn","true");
+        localStorage.setItem("currentUser",user.username);
+
+        window.location.href="dashboard.html";
+
+    }else{
+
+        document.getElementById("msg").innerHTML="Invalid Username or Password";
+
+    }
+
+}
+
+// Dashboard
+
+if(window.location.pathname.includes("dashboard.html")){
+
+    if(localStorage.getItem("loggedIn")!="true"){
+
+        window.location.href="login.html";
+
+    }
+
+    document.getElementById("welcome").innerHTML=
+    "Hello, "+localStorage.getItem("currentUser");
+
+}
+
+function logout(){
+
+    localStorage.removeItem("loggedIn");
+    localStorage.removeItem("currentUser");
+
+    window.location.href="index.html";
+
+}

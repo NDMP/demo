@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Football Zone Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<div class="sidebar">
+
+<h2>⚽ Football Zone</h2>
+
+<button>🏠 Home</button>
+<button>📅 Fixtures</button>
+<button>🔴 Live Scores</button>
+<button>🏆 Leagues</button>
+<button>👕 Teams</button>
+<button>⭐ Players</button>
+<button>📊 Statistics</button>
+<button>📰 News</button>
+<button>🎥 Highlights</button>
+<button>❤️ Favorites</button>
+<button>⚙ Settings</button>
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<!-- ================= MAIN ================= -->
+
+<div class="main">
+
+<!-- Header -->
+
+<header>
+
+<h1>Football Dashboard</h1>
+
+<input type="text" placeholder="Search Team, Player, League...">
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h2>Welcome Football Fans!</h2>
+
+<p>
+
+Watch live football updates, explore player statistics,
+league standings, upcoming fixtures, and breaking news
+from all around the world.
+
+</p>
+
+</section>
+
+<!-- Live Matches -->
+
+<section>
+
+<h2>🔴 Live Matches</h2>
+
+<div class="card">
+
+<h3>Manchester City vs Liverpool</h3>
+
+<p>Premier League</p>
+
+<h1>2 - 1</h1>
+
+<p>72 Minutes</p>
+
+</div>
+
+<div class="card">
+
+<h3>Barcelona vs Real Madrid</h3>
+
+<p>La Liga</p>
+
+<h1>1 - 1</h1>
+
+<p>54 Minutes</p>
+
+</div>
+
+<div class="card">
+
+<h3>Bayern Munich vs Dortmund</h3>
+
+<p>Bundesliga</p>
+
+<h1>3 - 0</h1>
+
+<p>80 Minutes</p>
+
+</div>
+
+</section>
+
+<!-- Upcoming Matches -->
+
+<section>
+
+<h2>📅 Upcoming Fixtures</h2>
+
+<table>
+
+<tr>
+
+<th>Date</th>
+
+<th>Match</th>
+
+<th>League</th>
+
+<th>Time</th>
+
+</tr>
+
+<tr>
+
+<td>12 July</td>
+
+<td>Chelsea vs Arsenal</td>
+
+<td>Premier League</td>
+
+<td>7:30 PM</td>
+
+</tr>
+
+<tr>
+
+<td>13 July</td>
+
+<td>Juventus vs AC Milan</td>
+
+<td>Serie A</td>
+
+<td>8:00 PM</td>
+
+</tr>
+
+<tr>
+
+<td>14 July</td>
+
+<td>PSG vs Marseille</td>
+
+<td>Ligue 1</td>
+
+<td>9:00 PM</td>
+
+</tr>
+
+<tr>
+
+<td>15 July</td>
+
+<td>Inter vs Napoli</td>
+
+<td>Serie A</td>
+
+<td>10:00 PM</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- League Table -->
+
+<section>
+
+<h2>🏆 League Standings</h2>
+
+<table>
+
+<tr>
+
+<th>Pos</th>
+
+<th>Club</th>
+
+<th>Played</th>
+
+<th>Points</th>
+
+</tr>
+
+<tr><td>1</td><td>Manchester City</td><td>38</td><td>92</td></tr>
+<tr><td>2</td><td>Liverpool</td><td>38</td><td>89</td></tr>
+<tr><td>3</td><td>Arsenal</td><td>38</td><td>82</td></tr>
+<tr><td>4</td><td>Chelsea</td><td>38</td><td>77</td></tr>
+<tr><td>5</td><td>Tottenham</td><td>38</td><td>72</td></tr>
+
+</table>
+
+</section>
+
+<!-- Top Scorers -->
+
+<section>
+
+<h2>⚽ Top Scorers</h2>
+
+<ol>
+
+<li>Erling Haaland - 36 Goals</li>
+<li>Harry Kane - 31 Goals</li>
+<li>Mbappe - 29 Goals</li>
+<li>Vinicius Jr - 26 Goals</li>
+<li>Lewandowski - 24 Goals</li>
+
+</ol>
+
+</section>
+
+<!-- Teams -->
+
+<section>
+
+<h2>👕 Popular Clubs</h2>
+
+<div class="card">
+<h3>Manchester City</h3>
+<p>England</p>
+<p>Coach: Pep Guardiola</p>
+</div>
+
+<div class="card">
+<h3>Real Madrid</h3>
+<p>Spain</p>
+<p>Coach: Carlo Ancelotti</p>
+</div>
+
+<div class="card">
+<h3>Barcelona</h3>
+<p>Spain</p>
+<p>Coach: Hansi Flick</p>
+</div>
+
+<div class="card">
+<h3>Bayern Munich</h3>
+<p>Germany</p>
+<p>Coach: Vincent Kompany</p>
+</div>
+
+</section>
+
+<!-- Match Statistics -->
+
+<section>
+
+<h2>📊 Match Statistics</h2>
+
+<table>
+
+<tr>
+
+<th>Category</th>
+
+<th>Home</th>
+
+<th>Away</th>
+
+</tr>
+
+<tr><td>Possession</td><td>61%</td><td>39%</td></tr>
+<tr><td>Shots</td><td>17</td><td>9</td></tr>
+<tr><td>Shots on Target</td><td>8</td><td>4</td></tr>
+<tr><td>Corners</td><td>6</td><td>2</td></tr>
+<tr><td>Yellow Cards</td><td>1</td><td>3</td></tr>
+
+</table>
+
+</section>
+
+<!-- Player Of Week -->
+
+<section>
+
+<h2>⭐ Player Of The Week</h2>
+
+<div class="card">
+
+<h3>Erling Haaland</h3>
+
+<p>
+
+Goals : 4 <br>
+Assists : 2 <br>
+Shots : 11 <br>
+Rating : 9.8/10
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Latest News -->
+
+<section>
+
+<h2>📰 Football News</h2>
+
+<div class="card">
+
+<h3>Champions League Draw Released</h3>
+
+<p>
+
+Top clubs will face each other in exciting knockout matches
+starting next month.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Transfer Window Opens</h3>
+
+<p>
+
+Several clubs are expected to spend millions to strengthen
+their squads.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Young Player Wins Golden Boy Award</h3>
+
+<p>
+
+The 19-year-old midfielder receives Europe's best young
+player award.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Sponsors -->
+
+<section>
+
+<h2>🤝 Sponsors</h2>
+
+<ul>
+
+<li>Nike</li>
+<li>Adidas</li>
+<li>Puma</li>
+<li>EA Sports</li>
+<li>Coca Cola</li>
+
+</ul>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<hr>
+
+<p>
+
+Football Zone Dashboard © 2026
+
+</p>
+
+<p>
+
+Developed using HTML, CSS and JavaScript
+
+</p>
+
+</footer>
+
+</div>
+
+<script>
+
+function logout()
+{
+    alert("Logged Out Successfully");
+}
+
+</script>
+<div class="sidebar">
+
+<h2>⚽ Football Zone</h2>
+
+<button onclick="goToSection('home')">🏠 Home</button>
+
+<button onclick="goToSection('live')">🔴 Live Scores</button>
+
+<button onclick="goToSection('fixtures')">📅 Fixtures</button>
+
+<button onclick="goToSection('league')">🏆 Leagues</button>
+
+<button onclick="goToSection('teams')">👕 Teams</button>
+
+<button onclick="goToSection('players')">⭐ Players</button>
+
+<button onclick="goToSection('stats')">📊 Statistics</button>
+
+<button onclick="goToSection('news')">📰 News</button>
+
+<button onclick="goToSection('highlights')">🎥 Highlights</button>
+
+<button onclick="goToSection('favorites')">❤️ Favorites</button>
+
+<button onclick="goToSection('settings')">⚙ Settings</button>
+
+<button onclick="logout()">🚪 Logout</button>
+
+</div>
+</body>
+
+</html>
